@@ -7,6 +7,8 @@ outra com **uma linha por produto** — pronta para abrir no Excel, conferir, fi
 
 Biblioteca + linha de comando. O CSV usa **só a biblioteca padrão do Python**; o XLSX é opcional (`openpyxl`).
 
+<p align="center"><img src="docs/terminal.png" alt="nfe-xml-para-planilha rodando no terminal" width="90%"></p>
+
 ## Para quem é
 
 - **Escritórios de contabilidade** que recebem do cliente um ZIP com centenas de XMLs e precisam conferir
