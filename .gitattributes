@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Planilhas de exemplo: mantidas byte a byte (CSV com BOM e CRLF, como a ferramenta gera).
+exemplos/planilhas/*.csv -text
+*.xlsx binary

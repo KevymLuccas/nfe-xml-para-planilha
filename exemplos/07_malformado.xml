@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ARQUIVO FICTICIO e propositalmente QUEBRADO (corte no meio do arquivo), usado para testar o tratamento de erro. -->
+<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+  <infNFe versao="4.00" Id="NFe35260312345678000195550010000010041405060708">
+    <ide>
+      <cUF>35</cUF>
+      <natOp>Venda de mercadoria</natOp>
+      <mod>55</mod>
+      <serie>1</serie>
+      <nNF>1004</nNF>
+      <dhEmi>2026-03-20T08:00:00-03:00</dhEmi>
+    </ide>
+    <emit>
+      <CNPJ>12345678000195</CNPJ>
+      <xNome>Loja Exemplo LTDA

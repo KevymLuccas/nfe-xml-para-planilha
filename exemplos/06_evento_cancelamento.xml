@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ARQUIVO FICTICIO gerado para testes: evento de cancelamento (110111) da NFC-e 05_nfce_consumidor.xml. Sem valor fiscal. -->
+<procEventoNFe xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.00">
+  <evento xmlns="http://www.portalfiscal.inf.br/nfe" versao="1.00">
+    <infEvento Id="ID1101113526031234567800019565002000000345140506070001">
+      <cOrgao>35</cOrgao>
+      <tpAmb>2</tpAmb>
+      <CNPJ>12345678000195</CNPJ>
+      <chNFe>35260312345678000195650020000003451405060700</chNFe>
+      <dhEvento>2026-03-18T18:40:00-03:00</dhEvento>
+      <tpEvento>110111</tpEvento>
+      <nSeqEvento>1</nSeqEvento>
+      <verEvento>1.00</verEvento>
+      <detEvento versao="1.00">
+        <descEvento>Cancelamento</descEvento>
+        <nProt>135260000067890</nProt>
+        <xJust>Cancelamento de teste em documento ficticio</xJust>
+      </detEvento>
+    </infEvento>
+    <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+      <SignedInfo>
+        <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+        <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+        <Reference URI="#ID1101113526031234567800019565002000000345140506070001">
+          <Transforms>
+            <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+            <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+          </Transforms>
+          <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+          <DigestValue>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</DigestValue>
+        </Reference>
+      </SignedInfo>
+      <SignatureValue>RE9DVU1FTlRPIEZJQ1RJQ0lPIC0gU0VNIFZBTE9SIEZJU0NBTA==</SignatureValue>
+      <KeyInfo>
+        <X509Data>
+          <X509Certificate>RE9DVU1FTlRPIEZJQ1RJQ0lPIC0gU0VNIFZBTE9SIEZJU0NBTA==</X509Certificate>
+        </X509Data>
+      </KeyInfo>
+    </Signature>
+  </evento>
+  <retEvento versao="1.00">
+    <infEvento>
+      <tpAmb>2</tpAmb>
+      <verAplic>EXEMPLO_1.0</verAplic>
+      <cOrgao>35</cOrgao>
+      <cStat>135</cStat>
+      <xMotivo>Evento registrado e vinculado a NF-e</xMotivo>
+      <chNFe>35260312345678000195650020000003451405060700</chNFe>
+      <tpEvento>110111</tpEvento>
+      <xEvento>Cancelamento registrado</xEvento>
+      <nSeqEvento>1</nSeqEvento>
+      <dhRegEvento>2026-03-18T18:40:03-03:00</dhRegEvento>
+      <nProt>135260000067901</nProt>
+    </infEvento>
+  </retEvento>
+</procEventoNFe>

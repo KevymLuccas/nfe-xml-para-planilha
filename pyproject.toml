@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nfe-xml-para-planilha"
+version = "1.0.0"
+description = "Converte lotes de XML de NF-e/NFC-e (leiaute 4.00) em planilhas CSV/XLSX: uma linha por nota e uma por item."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kevym Luccas" }]
+keywords = ["nfe", "nfce", "nota fiscal", "xml", "csv", "xlsx", "contabilidade", "sefaz", "brasil"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Topic :: Text Processing :: Markup :: XML",
+]
+dependencies = []
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1"]
+dev = ["pytest>=7", "openpyxl>=3.1", "lxml>=5"]
+
+[project.scripts]
+nfe-planilha = "nfe_planilha.cli:main"
+
+[project.urls]
+"Código-fonte" = "https://github.com/KevymLuccas/nfe-xml-para-planilha"
+"Problemas" = "https://github.com/KevymLuccas/nfe-xml-para-planilha/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

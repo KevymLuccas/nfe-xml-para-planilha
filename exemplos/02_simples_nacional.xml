@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ARQUIVO FICTICIO gerado para testes: empresas, documentos, valores e assinatura sao inventados. Sem valor fiscal. -->
+<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+  <infNFe versao="4.00" Id="NFe35260311222333000181550010000000571556677884">
+    <ide>
+      <cUF>35</cUF>
+      <cNF>55667788</cNF>
+      <natOp>Venda de mercadoria - Simples Nacional</natOp>
+      <mod>55</mod>
+      <serie>1</serie>
+      <nNF>57</nNF>
+      <dhEmi>2026-03-10T14:00:00-03:00</dhEmi>
+      <tpNF>1</tpNF>
+      <idDest>1</idDest>
+      <cMunFG>3550308</cMunFG>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <cDV>4</cDV>
+      <tpAmb>2</tpAmb>
+      <finNFe>1</finNFe>
+      <indFinal>0</indFinal>
+      <indPres>1</indPres>
+      <procEmi>0</procEmi>
+      <verProc>exemplo-1.0</verProc>
+    </ide>
+    <emit>
+      <CNPJ>11222333000181</CNPJ>
+      <xNome>Papelaria Exemplo ME</xNome>
+      <enderEmit>
+        <xLgr>Rua dos Testes</xLgr>
+        <nro>45</nro>
+        <xCpl>Loja 2</xCpl>
+        <xBairro>Vila Exemplo</xBairro>
+        <cMun>3550308</cMun>
+        <xMun>Sao Paulo</xMun>
+        <UF>SP</UF>
+        <CEP>02000000</CEP>
+        <cPais>1058</cPais>
+        <xPais>BRASIL</xPais>
+      </enderEmit>
+      <IE>222333444555</IE>
+      <CRT>1</CRT>
+    </emit>
+    <dest>
+      <CNPJ>98765432000198</CNPJ>
+      <xNome>Cliente Exemplo</xNome>
+      <enderDest>
+        <xLgr>Avenida Ficticia</xLgr>
+        <nro>200</nro>
+        <xBairro>Bairro Teste</xBairro>
+        <cMun>3550308</cMun>
+        <xMun>Sao Paulo</xMun>
+        <UF>SP</UF>
+        <CEP>03000000</CEP>
+        <cPais>1058</cPais>
+        <xPais>BRASIL</xPais>
+      </enderDest>
+      <indIEDest>9</indIEDest>
+    </dest>
+    <det nItem="1">
+      <prod>
+        <cProd>PAP-010</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>Caderno universitario 200 folhas (ficticio)</xProd>
+        <NCM>48202000</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>10.0000</qCom>
+        <vUnCom>12.5000000000</vUnCom>
+        <vProd>125.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>10.0000</qTrib>
+        <vUnTrib>12.5000000000</vUnTrib>
+        <vDesc>5.00</vDesc>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMSSN102>
+            <orig>0</orig>
+            <CSOSN>102</CSOSN>
+          </ICMSSN102>
+        </ICMS>
+        <PIS>
+          <PISOutr>
+            <CST>99</CST>
+            <vBC>0.00</vBC>
+            <pPIS>0.0000</pPIS>
+            <vPIS>0.00</vPIS>
+          </PISOutr>
+        </PIS>
+        <COFINS>
+          <COFINSOutr>
+            <CST>99</CST>
+            <vBC>0.00</vBC>
+            <pCOFINS>0.0000</pCOFINS>
+            <vCOFINS>0.00</vCOFINS>
+          </COFINSOutr>
+        </COFINS>
+      </imposto>
+    </det>
+    <det nItem="2">
+      <prod>
+        <cProd>PAP-022</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>Caneta esferografica azul (ficticio)</xProd>
+        <NCM>96081000</NCM>
+        <CEST>1902000</CEST>
+        <CFOP>5405</CFOP>
+        <uCom>UN</uCom>
+        <qCom>20.0000</qCom>
+        <vUnCom>1.7500000000</vUnCom>
+        <vProd>35.00</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>20.0000</qTrib>
+        <vUnTrib>1.7500000000</vUnTrib>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMSSN500>
+            <orig>0</orig>
+            <CSOSN>500</CSOSN>
+          </ICMSSN500>
+        </ICMS>
+        <PIS>
+          <PISNT>
+            <CST>04</CST>
+          </PISNT>
+        </PIS>
+        <COFINS>
+          <COFINSNT>
+            <CST>04</CST>
+          </COFINSNT>
+        </COFINS>
+      </imposto>
+    </det>
+    <det nItem="3">
+      <prod>
+        <cProd>PAP-105</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>Mochila escolar (ficticio)</xProd>
+        <NCM>42029200</NCM>
+        <CFOP>5102</CFOP>
+        <uCom>UN</uCom>
+        <qCom>1.0000</qCom>
+        <vUnCom>89.9000000000</vUnCom>
+        <vProd>89.90</vProd>
+        <cEANTrib>SEM GTIN</cEANTrib>
+        <uTrib>UN</uTrib>
+        <qTrib>1.0000</qTrib>
+        <vUnTrib>89.9000000000</vUnTrib>
+        <indTot>1</indTot>
+      </prod>
+      <imposto>
+        <ICMS>
+          <ICMSSN101>
+            <orig>0</orig>
+            <CSOSN>101</CSOSN>
+            <pCredSN>1.2500</pCredSN>
+            <vCredICMSSN>1.12</vCredICMSSN>
+          </ICMSSN101>
+        </ICMS>
+        <PIS>
+          <PISOutr>
+            <CST>99</CST>
+            <vBC>0.00</vBC>
+            <pPIS>0.0000</pPIS>
+            <vPIS>0.00</vPIS>
+          </PISOutr>
+        </PIS>
+        <COFINS>
+          <COFINSOutr>
+            <CST>99</CST>
+            <vBC>0.00</vBC>
+            <pCOFINS>0.0000</pCOFINS>
+            <vCOFINS>0.00</vCOFINS>
+          </COFINSOutr>
+        </COFINS>
+      </imposto>
+    </det>
+    <total>
+      <ICMSTot>
+        <vBC>0.00</vBC>
+        <vICMS>0.00</vICMS>
+        <vICMSDeson>0.00</vICMSDeson>
+        <vFCP>0.00</vFCP>
+        <vBCST>0.00</vBCST>
+        <vST>0.00</vST>
+        <vFCPST>0.00</vFCPST>
+        <vFCPSTRet>0.00</vFCPSTRet>
+        <vProd>249.90</vProd>
+        <vFrete>0.00</vFrete>
+        <vSeg>0.00</vSeg>
+        <vDesc>5.00</vDesc>
+        <vII>0.00</vII>
+        <vIPI>0.00</vIPI>
+        <vIPIDevol>0.00</vIPIDevol>
+        <vPIS>0.00</vPIS>
+        <vCOFINS>0.00</vCOFINS>
+        <vOutro>0.00</vOutro>
+        <vNF>244.90</vNF>
+      </ICMSTot>
+    </total>
+    <transp>
+      <modFrete>9</modFrete>
+    </transp>
+    <pag>
+      <detPag>
+        <tPag>01</tPag>
+        <vPag>244.90</vPag>
+      </detPag>
+    </pag>
+    <infAdic>
+      <infCpl>DOCUMENTO FICTICIO GERADO PARA TESTES - SEM VALOR FISCAL. Empresa optante pelo Simples Nacional (exemplo).</infCpl>
+    </infAdic>
+  </infNFe>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/>
+      <Reference URI="#NFe35260311222333000181550010000000571556677884">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+          <Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/>
+        <DigestValue>AAAAAAAAAAAAAAAAAAAAAAAAAAA=</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>RE9DVU1FTlRPIEZJQ1RJQ0lPIC0gU0VNIFZBTE9SIEZJU0NBTA==</SignatureValue>
+    <KeyInfo>
+      <X509Data>
+        <X509Certificate>RE9DVU1FTlRPIEZJQ1RJQ0lPIC0gU0VNIFZBTE9SIEZJU0NBTA==</X509Certificate>
+      </X509Data>
+    </KeyInfo>
+  </Signature>
+</NFe>

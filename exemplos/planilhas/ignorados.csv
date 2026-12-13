@@ -1,0 +1,4 @@
+﻿arquivo;motivo;detalhe
+06_evento_cancelamento.xml;evento de cancelamento;XML de evento 110111 (Cancelamento) da chave 35260312345678000195650020000003451405060700
+07_malformado.xml;XML inválido;XML malformado: no element found (linha 16, coluna 0)
+08_outro_documento.xml;não é NF-e/NFC-e;elemento raiz <pedido> não é de NF-e/NFC-e

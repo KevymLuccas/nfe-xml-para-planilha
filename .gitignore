@@ -1,0 +1,33 @@
+# Ambiente virtual e caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Schemas XSD oficiais (baixe do Portal da NF-e; não são redistribuídos aqui)
+tests/schemas/
+
+# Saídas geradas localmente (as planilhas de exemplo em exemplos/planilhas/ são versionadas)
+/planilhas/
+*.xlsx
+!exemplos/planilhas/*.xlsx
+
+# Nunca versione notas reais
+xmls/
+notas_reais/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

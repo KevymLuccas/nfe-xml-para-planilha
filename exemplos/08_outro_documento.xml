@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ARQUIVO FICTICIO: XML bem formado que NAO e uma NF-e (ex.: um pedido exportado por outro sistema). Deve ser ignorado. -->
+<pedido numero="77">
+  <cliente>Cliente Exemplo</cliente>
+  <total>100.00</total>
+</pedido>
